@@ -65,4 +65,4 @@ iface = gr.Interface(
     flagging_mode="never"
 )
 
-iface.launch()
+iface.launch(server_name="0.0.0.0", server_port=7860)
